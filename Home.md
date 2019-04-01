@@ -2,8 +2,10 @@ Welcome to the university-apps wiki!
 
 This repository holds applications for the BB Group of Colleges
 
-Application Currently in Progress
-* Accounts App (Fees Management)
+***
 
-Application To be Made (Further)
-* N/A
+> **Application currently in progress**
+> * Accounts App (Fees Management)
+
+> **Application to be made further**
+> * N/A
