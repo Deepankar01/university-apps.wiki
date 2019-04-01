@@ -1,1 +1,1 @@
-![ER Diagram](docs/ER Diagram.jpg)
+![Database ER](https://github.com/Deepankar01/university-apps/blob/master/docs/ER%20Diagram.jpg)
