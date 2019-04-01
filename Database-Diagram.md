@@ -1,0 +1,1 @@
+![ER Diagram](docs/ER Diagram.jpg)
